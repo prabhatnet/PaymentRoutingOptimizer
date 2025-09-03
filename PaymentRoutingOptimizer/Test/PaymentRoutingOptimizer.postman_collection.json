@@ -1,0 +1,97 @@
+{
+    "info": {
+        "name": "Payment Routing Optimizer",
+        "_postman_id": "12345678-aaaa-bbbb-cccc-1234567890ab",
+        "description": "Postman collection for testing the Dynamic Payment Routing Optimizer API (C# + Azure).",
+        "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+    },
+    "item": [
+        {
+            "name": "Route Payment - Low Risk Credit Card",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"amount\": 250,\n  \"country\": \"US\",\n  \"paymentMethod\": \"Credit\",\n  \"channel\": \"Web\",\n  \"riskLevel\": \"Low\"\n}"
+                },
+                "url": {
+                    "raw": "https://localhost:5001/api/payment/routePayment",
+                    "protocol": "https",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5001",
+                    "path": [
+                        "api",
+                        "payment",
+                        "routePayment"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Route Payment - High Risk Debit Card",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"amount\": 1000,\n  \"country\": \"BR\",\n  \"paymentMethod\": \"Debit\",\n  \"channel\": \"Mobile\",\n  \"riskLevel\": \"High\"\n}"
+                },
+                "url": {
+                    "raw": "https://localhost:5001/api/payment/routePayment",
+                    "protocol": "https",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5001",
+                    "path": [
+                        "api",
+                        "payment",
+                        "routePayment"
+                    ]
+                }
+            }
+        },
+        {
+            "name": "Route Payment - Wallet Transaction",
+            "request": {
+                "method": "POST",
+                "header": [
+                    {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                    }
+                ],
+                "body": {
+                    "mode": "raw",
+                    "raw": "{\n  \"amount\": 75,\n  \"country\": \"IN\",\n  \"paymentMethod\": \"Wallet\",\n  \"channel\": \"CallCenter\",\n  \"riskLevel\": \"Medium\"\n}"
+                },
+                "url": {
+                    "raw": "https://localhost:5001/api/payment/routePayment",
+                    "protocol": "https",
+                    "host": [
+                        "localhost"
+                    ],
+                    "port": "5001",
+                    "path": [
+                        "api",
+                        "payment",
+                        "routePayment"
+                    ]
+                }
+            }
+        }
+    ]
+}
