@@ -1,0 +1,702 @@
+[
+  {
+    "Amount": 863.48,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 167.93,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 384.65,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 380.30,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 807.80,
+    "Country": "UK",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 395.48,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 25.37,
+    "Country": "US",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 690.06,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 448.76,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 169.54,
+    "Country": "DE",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 195.31,
+    "Country": "US",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 210.07,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 974.51,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 987.45,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 373.09,
+    "Country": "US",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 512.17,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 920.90,
+    "Country": "IN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 670.62,
+    "Country": "CN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 8.68,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 815.06,
+    "Country": "DE",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 838.23,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 408.73,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 371.66,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 261.99,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 928.26,
+    "Country": "US",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 667.77,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 120.90,
+    "Country": "CN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 615.76,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 921.01,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 755.76,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 579.74,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 545.99,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 794.91,
+    "Country": "US",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 314.22,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 555.30,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 156.63,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 42.34,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 998.97,
+    "Country": "IN",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 918.04,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 640.73,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 372.63,
+    "Country": "DE",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 50.87,
+    "Country": "IN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 811.03,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 234.49,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 326.98,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 465.06,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 482.29,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 432.67,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 430.45,
+    "Country": "UK",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 912.13,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 131.24,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 991.83,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 682.48,
+    "Country": "US",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 998.17,
+    "Country": "US",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 932.06,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 802.47,
+    "Country": "CN",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 326.84,
+    "Country": "DE",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 325.20,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 707.16,
+    "Country": "IN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 966.79,
+    "Country": "US",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 256.85,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 917.85,
+    "Country": "IN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 45.66,
+    "Country": "UK",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 869.35,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 561.70,
+    "Country": "UK",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 101.76,
+    "Country": "CN",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 586.98,
+    "Country": "US",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 379.69,
+    "Country": "DE",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 549.54,
+    "Country": "UK",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 66.71,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 568.62,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 100.29,
+    "Country": "UK",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 20.53,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 836.04,
+    "Country": "US",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 912.35,
+    "Country": "US",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 605.81,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 112.05,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 322.15,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 417.56,
+    "Country": "US",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 512.75,
+    "Country": "UK",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 546.17,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 377.27,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 196.20,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 179.02,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 722.41,
+    "Country": "US",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 909.36,
+    "Country": "CN",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 149.17,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 329.91,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 443.43,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 524.30,
+    "Country": "CN",
+    "PaymentMethod": "Credit",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 104.63,
+    "Country": "US",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 714.02,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "CallCenter",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 74.63,
+    "Country": "IN",
+    "PaymentMethod": "Debit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 215.26,
+    "Country": "DE",
+    "PaymentMethod": "Credit",
+    "Channel": "Mobile",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 384.32,
+    "Country": "IN",
+    "PaymentMethod": "Credit",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 743.27,
+    "Country": "DE",
+    "PaymentMethod": "Debit",
+    "Channel": "Web",
+    "RiskLevel": "Low"
+  },
+  {
+    "Amount": 165.94,
+    "Country": "UK",
+    "PaymentMethod": "Wallet",
+    "Channel": "Mobile",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 233.12,
+    "Country": "IN",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "Medium"
+  },
+  {
+    "Amount": 694.43,
+    "Country": "CN",
+    "PaymentMethod": "Debit",
+    "Channel": "CallCenter",
+    "RiskLevel": "High"
+  },
+  {
+    "Amount": 375.48,
+    "Country": "DE",
+    "PaymentMethod": "Wallet",
+    "Channel": "Web",
+    "RiskLevel": "High"
+  }
+]
