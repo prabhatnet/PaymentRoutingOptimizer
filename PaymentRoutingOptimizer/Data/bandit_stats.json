@@ -1,0 +1,12 @@
+{
+  "Rewards": {
+    "Cybersource": 0.978,
+    "Stripe": 1.96,
+    "Adyen": 0.972
+  },
+  "Counts": {
+    "Cybersource": 1,
+    "Stripe": 2,
+    "Adyen": 1
+  }
+}
