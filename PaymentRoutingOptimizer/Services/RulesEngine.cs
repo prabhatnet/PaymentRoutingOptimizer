@@ -36,6 +36,13 @@ namespace PaymentRoutingOptimizer.Services
             //Default to Cybersource for all USD transactions or Visa payments
             if (tx.Currency == "USD")
             {
+                if (tx.Amount < 50) // Use Stripe as lower fees for small amounts
+                {
+                    if (tx.RiskLevel == "High") // But if high risk, use Adyen even if more expensive
+                        return _gateways.First(g => g.Name == "Adyen");
+                    else
+                        return _gateways.First(g => g.Name == "Stripe");
+                }
                 return _gateways.First(g => g.Name == "Cybersource");
             }
             else

@@ -10,7 +10,7 @@ var builder = WebApplication.CreateBuilder(args);
 var gateways = new List<Gateway>
 {
     new Gateway { Name = "Cybersource", ApprovalRate = 0.80, FeePercentage = 0.022, LatencyMs = 200 },
-    new Gateway { Name = "Stripe", ApprovalRate = 0.90, FeePercentage = 0.020, LatencyMs = 180 },
+    new Gateway { Name = "Stripe", ApprovalRate = 0.90, FeePercentage = 0.016, LatencyMs = 180 },
     new Gateway { Name = "Adyen", ApprovalRate = 0.88, FeePercentage = 0.028, LatencyMs = 100 }
 };
 
